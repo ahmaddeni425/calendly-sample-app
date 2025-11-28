@@ -17,19 +17,19 @@ export default () => (
             letterSpacing: '-0.00833em',
           }}
         >
-          BuzzwordCRM
+          calendly crm
         </h1>
       </div>
       <div className="row">
         <h4 className="center-align" style={{ color: 'rgba(0, 0, 0, 0.54)' }}>
-          Innovative! Disruptive! Freemium!
+          Sample Integrations
         </h4>
       </div>
       <div className="row">
         <div className="center-align">
           <a
             className="waves-effect waves-light btn-large"
-            style={{ backgroundColor: '#ee6e73' }}
+            style={{ backgroundColor: '#6e83eeff' }}
             href="/oauth"
           >
             Log in with Calendly

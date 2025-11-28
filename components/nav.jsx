@@ -6,14 +6,14 @@ export default () => {
 
   return (
     <nav>
-      <div className="nav-wrapper">
+      <div className="nav-wrapper" style="background-color: blue;">
         {auth?.authenticated ? (
           <a href="/" className="brand-logo" style={{ paddingLeft: '15px' }}>
-            BuzzwordCRM
+            Sample CRM
           </a>
         ) : (
           <a href="/" className="brand-logo" style={{ paddingLeft: '15px' }}>
-            BuzzwordCRM
+            Sample CRM
           </a>
         )}
 
