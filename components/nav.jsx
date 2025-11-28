@@ -6,7 +6,7 @@ export default () => {
 
   return (
     <nav>
-      <div className="nav-wrapper" style="background-color: blue;">
+      <div className="nav-wrapper" style={{ backgroundColor: 'blue' }}>
         {auth?.authenticated ? (
           <a href="/" className="brand-logo" style={{ paddingLeft: '15px' }}>
             Sample CRM
